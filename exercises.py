@@ -12,14 +12,14 @@
 # - Use a conditional statement to check if `python_is_fun` is `True`.
 # - If `python_is_fun` is `True`, print the message "Python is fun!"
 
-# def print_greeting():
-#     # Your code goes here. Remember to indent!
-#     python_is_fun = True
-#     if python_is_fun:
-#         print("Python is fun!")
+def print_greeting():
+    # Your code goes here. Remember to indent!
+    python_is_fun = True
+    if python_is_fun:
+        print("Python is fun!")
 
-# # Call the function
-# print_greeting()
+# Call the function
+print_greeting()
 
 ##################################################################
 
@@ -40,17 +40,17 @@
 # - Utilize the `in` operator to check for vowels.
 # - Ensure to provide feedback for non-alphabetical or invalid entries.
 
-# def check_letter():
-#     letter= input ('Enter a letter between a-z ot A-Z and determine it type').lower()
+def check_letter():
+    letter= input ('Enter a letter between a-z ot A-Z and determine it type').lower()
 
-#     if letter in "aeiou" :
-#         print(f' The letter you inter it is a vowel letter ({letter})')
+    if letter in "aeiou" :
+        print(f' The letter you inter it is a vowel letter ({letter})')
 
-#     elif letter not in "aeiou":
-#         print(f' The letter ({letter}) is a consonant')
+    elif letter not in "aeiou":
+        print(f' The letter ({letter}) is a consonant')
 
-# # Call the function
-# check_letter()
+# Call the function
+check_letter()
 
 ##################################################################
 
@@ -70,20 +70,20 @@
 # - Use `int()` to convert the input to an integer. Ensure to handle any conversion errors gracefully.
 # - Use a conditional statement to check if the age meets the minimum voting age requirement.
 
-# def check_voting_eligibility():
-#     age = int(input("Please enter your age:"))
+def check_voting_eligibility():
+    age = int(input("Please enter your age:"))
 
-#     if age < 0 :
-#         print("wrong, enter your correct age")
+    if age < 0 :
+        print("wrong, enter your correct age")
 
-#     elif  age >= 21:
-#         print(f'You can Vite')
+    elif  age >= 21:
+        print(f'You can Vite')
 
-#     elif age <21 :
-#         print(f'you cannot Vote')
+    elif age <21 :
+        print(f'you cannot Vote')
 
-# # Call the function
-# check_voting_eligibility()
+# Call the function
+check_voting_eligibility()
 
 
 
@@ -106,25 +106,25 @@
 # - Convert the string input to an integer using `int()`.
 # - Apply conditional logic to perform the correct age calculation based on the dog's age.
 
-# def calculate_dog_years():
-#    dog_age = int(input(" please inter your dog age : "))
+def calculate_dog_years():
+   dog_age = int(input(" please inter your dog age : "))
    
 
-#    if dog_age < 0:
-#        print(f'inter the correct age')
+   if dog_age < 0:
+       print(f'inter the correct age')
 
-#    elif dog_age <=2 :
-#        dog_year = dog_age *10
-#        print(f"The dog's age in dog years is{dog_year} ")
+   elif dog_age <=2 :
+       dog_year = dog_age *10
+       print(f"The dog's age in dog years is{dog_year} ")
 
-#    else:
-#        dog_year = 2*10 +(dog_age-2) *7
-#        print(f"The dog's age in dog years is {dog_year} ")
+   else:
+       dog_year = 2*10 +(dog_age-2) *7
+       print(f"The dog's age in dog years is {dog_year} ")
 
 
 
-# # Call the function
-# calculate_dog_years()
+# Call the function
+calculate_dog_years()
 
 
 
@@ -148,21 +148,21 @@
 # Hints:
 # - Use logical operators (`AND`, `OR`, `NOT`) in your if statements to handle multiple conditions.
 
-# def weather_advice():
-#     script_cold = input(' Write "yes" if the weather is cold and "no" if its not  ').lower()
-#     script_rain = input(' Write "yes" if its raining and "no" if its not  ').lower()
+def weather_advice():
+    script_cold = input(' Write "yes" if the weather is cold and "no" if its not  ').lower()
+    script_rain = input(' Write "yes" if its raining and "no" if its not  ').lower()
 
-#     if script_cold == "yes" and script_rain == "yes":
-#         print("Wear a waterproof coat")
-#     elif script_cold =="yes" and script_rain == "no" :
-#         print("Wear a warm coat")   
-#     elif script_cold != "yes" and script_rain == "yes":
-#         print("Carry an umbrella")
-#     elif script_cold == "no" and script_rain =="no":
-#         print("Wear light clothing")
+    if script_cold == "yes" and script_rain == "yes":
+        print("Wear a waterproof coat")
+    elif script_cold =="yes" and script_rain == "no" :
+        print("Wear a warm coat")   
+    elif script_cold != "yes" and script_rain == "yes":
+        print("Carry an umbrella")
+    elif script_cold == "no" and script_rain =="no":
+        print("Wear light clothing")
 
-# # Call the function
-# weather_advice()
+# Call the function
+weather_advice()
 
 
 
